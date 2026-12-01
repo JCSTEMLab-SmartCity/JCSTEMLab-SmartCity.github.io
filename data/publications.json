@@ -1,8 +1,8 @@
 [
   {
     "title": "V2VCrafter: Consistent Street-View Image Generation Across Vehicles",
-    "authors": "Yihang Tao, Yu Guo, Senkang Hu, Yanan Ma, Zihan Fang, Sam Tak Wu Kwong, Yuguang Fang",
-    "venue": "The 41st AAAI Conference on Artificial Intelligence",
+    "authors": "Yihang Tao<sup>*</sup>, Yu Guo<sup>*</sup>, Senkang Hu, Yanan Ma, Zihan Fang, Sam Tak Wu Kwong, Yuguang Fang",
+    "venue": "The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada",
     "type": "accepted",
     "year": "2026",
     "tags": [
