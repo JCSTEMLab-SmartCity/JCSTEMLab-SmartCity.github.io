@@ -1,5 +1,23 @@
 [
   {
+    "title": "V2VCrafter: Consistent Street-View Image Generation Across Vehicles",
+    "authors": "Yihang Tao, Yu Guo, Senkang Hu, Yanan Ma, Zihan Fang, Sam Tak Wu Kwong, Yuguang Fang",
+    "venue": "The 41st AAAI Conference on Artificial Intelligence",
+    "type": "accepted",
+    "year": "2026",
+    "tags": [
+      {
+        "text": "AAAI'27",
+        "class": "venue-tag"
+      },
+      {
+        "text": "PDF",
+        "class": "code-tag",
+        "link": "https://arxiv.org/pdf/2605.29471"
+      }
+    ]
+  },
+  {
     "title": "CP-Guard+: A New Paradigm for Malicious Agent Detection and Defense in Collaborative Perception",
     "authors": "Senkang Hu, Yihang Tao, Zihan Fang, Guowen Xu, Hangcheng Cao, Yiqin Deng, Sam Tak Wu Kwong, Yuguang Fang",
     "venue": "IEEE Transactions on Dependable and Secure Computing",
