@@ -555,6 +555,15 @@ function renderPublications(publications, container) {
         const authorsElement = document.createElement('p');
         authorsElement.className = 'authors';
         authorsElement.innerHTML = pub.authors;
+
+        // Explain the co-first-author marker when present
+        if ((pub.authors || '').includes('<sup>*</sup>')) {
+            const authorNote = document.createElement('span');
+            authorNote.className = 'author-note';
+            authorNote.textContent = '* Equal contribution.';
+            authorsElement.appendChild(authorNote);
+        }
+
         contentElement.appendChild(authorsElement);
 
         // Add full venue if it exists (for accepted papers)

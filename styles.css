@@ -1112,6 +1112,12 @@ nav.scrolled .nav-links a:hover {
     margin-bottom: 0.4rem;
 }
 
+.authors .author-note {
+    margin-left: 0.35rem;
+    font-size: 0.75rem;
+    color: var(--light-text);
+}
+
 .venue {
     font-size: 0.85rem;
     font-style: italic;
