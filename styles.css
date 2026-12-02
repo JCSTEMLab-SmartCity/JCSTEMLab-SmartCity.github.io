@@ -683,6 +683,7 @@ nav.scrolled .nav-links a:hover {
 }
 
 .yt-facade img,
+.lab-film-play img,
 .film-frame iframe {
     position: absolute;
     inset: 0;
@@ -712,8 +713,59 @@ nav.scrolled .nav-links a:hover {
 }
 
 .yt-facade:hover .yt-play,
-.yt-facade:focus-visible .yt-play {
+.yt-facade:focus-visible .yt-play,
+.lab-film-play:hover .yt-play,
+.lab-film-play:focus-visible .yt-play {
     background: var(--primary-color);
+}
+
+.lab-film-play {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.lab-film-play:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -4px;
+}
+
+.lab-film-languages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.9rem;
+    margin-top: 0.45rem;
+}
+
+.lab-film-languages button {
+    min-height: 2.5rem;
+    padding: 0.3rem 0.25rem;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--light-text);
+    font: inherit;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.lab-film-languages button:hover,
+.lab-film-languages button[aria-pressed="true"] {
+    color: var(--primary-color);
+}
+
+.lab-film-languages button[aria-pressed="true"] {
+    border-bottom-color: currentColor;
+}
+
+.lab-film-languages button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
 }
 
 .film-caption a {
