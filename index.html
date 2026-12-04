@@ -6,12 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JC STEM Lab of Smart City</title>
     <link rel="icon" type="image/png" href="/assets/favicon.png?v=20261017">
-    <link rel="stylesheet" href="styles.css?v=20261202">
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="assets/fonts/montserrat.css">
     <link rel="stylesheet" href="assets/fonts/fontawesome-subset.css">
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-400-latin.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-700-latin.woff2" crossorigin>
-    <link rel="preload" as="image" href="assets/opt/posters/JCLab-Film-teaser-poster.webp?v=20261202" fetchpriority="high">
+    <link rel="preload" as="image" href="assets/opt/posters/JCLab-Film-teaser-poster.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -41,8 +41,8 @@
             <div class="hero-slider">
                 <!-- Slide 1 (Video): lab film -->
                 <div class="hero-item video-slide active" data-autoplay-ms="11300">
-                    <video data-src="assets/films/JCLab-Film-teaser.mp4?v=20261202" autoplay muted loop playsinline preload="none"
-                        poster="assets/opt/posters/JCLab-Film-teaser-poster.webp?v=20261202"
+                    <video data-src="assets/films/JCLab-Film-teaser.mp4" autoplay muted loop playsinline preload="none"
+                        poster="assets/opt/posters/JCLab-Film-teaser-poster.webp"
                         class="hero-bg-video"></video>
                     <div class="hero-overlay"></div>
                     <div class="container hero-content">
@@ -235,18 +235,11 @@
                         cost-effective and sustainable solutions to building smarter cities.</p><br>
 
                     <div class="lab-film" id="lab-film">
-                        <div class="film-frame">
-                            <button type="button" class="lab-film-play" aria-label="Play Teaching the City to Think in English">
-                                <img src="assets/films/JCLab-Film-poster.jpg?v=20261202" alt="" loading="lazy" decoding="async">
-                                <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" focusable="false"><path d="M8 5v14l11-7z"/></svg></span>
-                            </button>
+                        <div class="film-frame yt-facade" data-yt="RkY7NE8U17I" role="button" tabindex="0" aria-label="Play Teaching the City to Think">
+                            <img src="assets/films/JCLab-Film-poster.jpg" alt="Teaching the City to Think, a film about the JC STEM Lab of Smart City" loading="lazy" decoding="async">
+                            <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" focusable="false"><path d="M8 5v14l11-7z"/></svg></span>
                         </div>
-                        <div class="lab-film-languages" role="group" aria-label="Film language">
-                            <button type="button" data-film-src="assets/films/JCLab-Film-EN.mp4" data-film-language="English" aria-pressed="true">English</button>
-                            <button type="button" data-film-src="assets/films/JCLab-Film-ZH.mp4" data-film-language="Chinese" aria-pressed="false" lang="zh">中文</button>
-                        </div>
-                        <p class="film-caption"><i>Teaching the City to Think</i> presents the lab's mission, research, and people in 2 minutes 40 seconds.</p>
-                        <p class="film-caption">Hong Kong 3D data from the HKSAR Government's Planning and Lands Departments via <a href="https://data.gov.hk/en/">DATA.GOV.HK</a>. Building footprints © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. <a href="https://sketchfab.com/3d-models/star-ferry-7b0f363137e94d688db63da2b4e0b376">Star Ferry</a> by chrisw225, adapted with lighting and animation under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+                        <p class="film-caption"><i>Teaching the City to Think</i>: the lab's mission, research, and people in 2 minutes 40 seconds.</p>
                     </div>
 
                     <div style="text-align: center; margin-top: 30px;">
@@ -718,7 +711,7 @@
         // Set copyright year
         document.getElementById('copyright-year').textContent = new Date().getFullYear();
     </script>
-    <script src="js/film-embed.js?v=20261202"></script>
+    <script src="js/film-embed.js"></script>
     <script src="script.js"></script>
     <script>
         // 增强平滑滚动效果
