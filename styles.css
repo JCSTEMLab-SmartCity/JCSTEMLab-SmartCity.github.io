@@ -868,6 +868,11 @@ nav.scrolled .nav-links a:hover {
     color: var(--text-color);
 }
 
+/* Keep the lead-in lighter so an emphasized event name reads as bold */
+.news-content h3:has(b) {
+    font-weight: 500;
+}
+
 .news-content p {
     color: var(--light-text);
     font-size: 0.9rem;
