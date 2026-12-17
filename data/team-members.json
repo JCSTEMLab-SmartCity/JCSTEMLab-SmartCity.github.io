@@ -460,7 +460,7 @@
               "title": "Prof. HOU, Junhui",
               "role": [
                 {
-                  "text": "Associate Professor",
+                  "text": "Professor",
                   "highlighted": true
                 },
                 {
@@ -495,7 +495,7 @@
                 "Semi/Un-supervised Data Modeling",
                 "Data Compression and Adaptive Transmission"
               ],
-              "biography": "\n\n\n\nJunhui Hou holds a B.Eng. degree in information engineering (Talented Students Program) from the South China University of Technology (SCUT), Guangzhou, China (2009), an M.Eng. degree in signal and information processing from Northwestern Polytechnical University (NPU), Xi’an, China (2012), and a Ph.D. degree from the School of Electrical and Electronic Engineering, Nanyang Technological University (NTU), Singapore (2016). He joined the Department of Computer Science at CityU as an Assistant Professor in 2017 and was promoted to Associate Professor in 2023. Dr. Hou's research interests include visual computing, e.g., image/video/3D geometry processing, analysis, and communication, graph structure learning, etc. Dr. Hou is a senior member of IEEE.",
+              "biography": "\n\n\n\nJunhui Hou holds a B.Eng. degree in information engineering (Talented Students Program) from the South China University of Technology (SCUT), Guangzhou, China (2009), an M.Eng. degree in signal and information processing from Northwestern Polytechnical University (NPU), Xi’an, China (2012), and a Ph.D. degree from the School of Electrical and Electronic Engineering, Nanyang Technological University (NTU), Singapore (2016). He joined the Department of Computer Science at CityU as an Assistant Professor in 2017, was promoted to Associate Professor in 2023, and is now a Professor. Dr. Hou's research interests include visual computing, e.g., image/video/3D geometry processing, analysis, and communication, graph structure learning, etc. Dr. Hou is a senior member of IEEE.",
               "education": [
                 {
                   "degree": "PhD in Electrical and Computer Engineering",
@@ -1913,80 +1913,6 @@
               "last_name": "louhuanhuan"
             }
           ]
-        },
-        {
-          "name": "Visiting Students",
-          "members": [
-            {
-              "id": "ra26-qinlangtian",
-              "title": "Mr. Langtian Qin",
-              "role": [
-                {
-                  "text": "PhD @ UC Irvine",
-                  "highlighted": true
-                },
-                {
-                  "text": "MSc @ USTC",
-                  "highlighted": false
-                },
-                {
-                  "text": "BSc @ Xidian University",
-                  "highlighted": false
-                }
-              ],
-              "avatar": "data/avatars/RA26_LangtianQin.jpg",
-              "socialLinks": [
-                {
-                  "type": "envelope",
-                  "url": "mailto:langiq@uci.edu",
-                  "icon": "fas fa-envelope",
-                  "title": "Email"
-                },
-                {
-                  "type": "google-scholar",
-                  "url": "https://scholar.google.com/citations?user=2gaiM-wAAAAJ",
-                  "icon": "fas fa-graduation-cap",
-                  "title": "Google Scholar"
-                },
-                {
-                  "type": "homepage",
-                  "url": "https://qlt315.github.io/",
-                  "icon": "fas fa-globe",
-                  "title": "Homepage"
-                },
-                {
-                  "type": "github",
-                  "url": "https://github.com/qlt315/",
-                  "icon": "fab fa-github",
-                  "title": "GitHub"
-                }
-              ],
-              "interests": [
-                "Wireless Networks",
-                "Mobile/Edge Computing",
-                "Machine Learning and Wireless Systems"
-              ],
-              "biography": "Langtian Qin received his B.E. degree in Information Engineering from Xidian University in 2021 and his M.S. degree in Electrical Engineering from the University of Science and Technology of China in 2024. He is currently pursuing the Ph.D. degree in Computer Science at UC Irvine and is a visiting student at City University of Hong Kong. His research interests lie at the intersection of machine learning and wireless systems.",
-              "education": [
-                {
-                  "degree": "PhD in Computer Science",
-                  "institution": "UC Irvine",
-                  "year": "2028 (expected)"
-                },
-                {
-                  "degree": "MSc in Electrical Engineering",
-                  "institution": "University of Science and Technology of China",
-                  "year": 2024
-                },
-                {
-                  "degree": "BSc in Information Engineering",
-                  "institution": "Xidian University",
-                  "year": 2021
-                }
-              ],
-              "last_name": "qinlangtian"
-            }
-          ]
         }
       ]
     },
@@ -2460,6 +2386,75 @@
         {
           "name": "Former Visiting Students",
           "members": [
+            {
+              "id": "ra26-qinlangtian",
+              "title": "Mr. Langtian Qin",
+              "role": [
+                {
+                  "text": "PhD @ UC Irvine",
+                  "highlighted": true
+                },
+                {
+                  "text": "MSc @ USTC",
+                  "highlighted": false
+                },
+                {
+                  "text": "BSc @ Xidian University",
+                  "highlighted": false
+                }
+              ],
+              "avatar": "data/avatars/RA26_LangtianQin.jpg",
+              "socialLinks": [
+                {
+                  "type": "envelope",
+                  "url": "mailto:langiq@uci.edu",
+                  "icon": "fas fa-envelope",
+                  "title": "Email"
+                },
+                {
+                  "type": "google-scholar",
+                  "url": "https://scholar.google.com/citations?user=2gaiM-wAAAAJ",
+                  "icon": "fas fa-graduation-cap",
+                  "title": "Google Scholar"
+                },
+                {
+                  "type": "homepage",
+                  "url": "https://qlt315.github.io/",
+                  "icon": "fas fa-globe",
+                  "title": "Homepage"
+                },
+                {
+                  "type": "github",
+                  "url": "https://github.com/qlt315/",
+                  "icon": "fab fa-github",
+                  "title": "GitHub"
+                }
+              ],
+              "interests": [
+                "Wireless Networks",
+                "Mobile/Edge Computing",
+                "Machine Learning and Wireless Systems"
+              ],
+              "biography": "Langtian Qin received his B.E. degree in Information Engineering from Xidian University in 2021 and his M.S. degree in Electrical Engineering from the University of Science and Technology of China in 2024. He is currently pursuing the Ph.D. degree in Computer Science at UC Irvine and was a visiting student at City University of Hong Kong. His research interests lie at the intersection of machine learning and wireless systems.",
+              "education": [
+                {
+                  "degree": "PhD in Computer Science",
+                  "institution": "UC Irvine",
+                  "year": "2028 (expected)"
+                },
+                {
+                  "degree": "MSc in Electrical Engineering",
+                  "institution": "University of Science and Technology of China",
+                  "year": 2024
+                },
+                {
+                  "degree": "BSc in Information Engineering",
+                  "institution": "Xidian University",
+                  "year": 2021
+                }
+              ],
+              "last_name": "qinlangtian"
+            },
             {
               "id": "visitor24-liuyaxuan",
               "title": "Dr. LIU, Yaxuan",
