@@ -730,7 +730,7 @@ function renderNewsItems(newsData, containerId, limit = 8) {
             categoryElement.textContent = `${newsItem.category || 'Others'} | `;
             titleElement.appendChild(categoryElement);
 
-            if (newsItem.title && /<a href=|<b>/.test(newsItem.title)) {
+            if (newsItem.title && newsItem.title.includes('<a href=')) {
                 titleElement.insertAdjacentHTML('beforeend', newsItem.title);
             } else {
                 titleElement.appendChild(document.createTextNode(newsItem.title));
