@@ -1,5 +1,23 @@
 [
   {
+    "title": "Continuous Syndrome Forensics for Proactive Image Manipulation Localization and Reconstruction",
+    "authors": "Haonan An, Yihang Tao, Yebin Zheng, Zihan Fang, Guang Hua, Hangcheng Cao, Guowen Xu, Yuguang Fang",
+    "venue": "The 15th International Conference on Learning Representations, San Francisco, CA, USA",
+    "type": "accepted",
+    "year": "2026",
+    "tags": [
+      {
+        "text": "ICLR'27",
+        "class": "venue-tag"
+      },
+      {
+        "text": "PDF",
+        "class": "code-tag",
+        "link": "https://arxiv.org/pdf/2612.33163"
+      }
+    ]
+  },
+  {
     "title": "V2VCrafter: Consistent Street-View Image Generation Across Vehicles",
     "authors": "Yihang Tao<sup>*</sup>, Yu Guo<sup>*</sup>, Senkang Hu, Yanan Ma, Zihan Fang, Sam Tak Wu Kwong, Yuguang Fang",
     "venue": "The 41st Annual AAAI Conference on Artificial Intelligence, Montréal, Canada",
