@@ -386,7 +386,7 @@ function loadAllNews() {
         .catch(error => console.error('Error loading all news:', error));
 }
 
-const NEWS_CATEGORY_ORDER = ['Career', 'Awards', 'Events', 'Service', 'Visits', 'Media', 'Research', 'Others'];
+const NEWS_CATEGORY_ORDER = ['Career', 'Awards', 'Grant', 'Events', 'Service', 'Visits', 'Media', 'Research', 'Others'];
 
 function setupNewsFilters(newsData) {
     const filtersContainer = document.getElementById('news-filters');
